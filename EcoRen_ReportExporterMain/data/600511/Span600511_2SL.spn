@@ -1,0 +1,2378 @@
+::GirBody format Version 1.00::
+<GirBodyMax>n[   33]:
++++<No.>n[    0]:<Num>n[    1]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G21       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4765]:
+ <x1>n[      3960]:<x2>n[      8725]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    1]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X1        ]:<SideDivideType>n[  2]:<SideDivide>n[   90]:<SideP1>n[      2910]:<SideP2>n[      3960]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    3]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[      8725]:<SideP2>n[      9875]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    1]:<Num>n[    2]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G22       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4950]:
+ <x1>n[      9875]:<x2>n[     14825]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    3]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[      8725]:<SideP2>n[      9875]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    5]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X3        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     14825]:<SideP2>n[     15975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    2]:<Num>n[    3]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G22       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4850]:
+ <x1>n[     15975]:<x2>n[     20825]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    5]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X3        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     14825]:<SideP2>n[     15975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    7]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X4        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     20825]:<SideP2>n[     21975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    3]:<Num>n[    4]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G22       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4950]:
+ <x1>n[     21975]:<x2>n[     26925]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    7]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X4        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     20825]:<SideP2>n[     21975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    9]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X5        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     26925]:<SideP2>n[     28075]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    4]:<Num>n[    5]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G22       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4900]:
+ <x1>n[     28075]:<x2>n[     32975]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    9]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X5        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     26925]:<SideP2>n[     28075]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   11]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X6        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     32975]:<SideP2>n[     34125]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    5]:<Num>n[    6]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G22       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4900]:
+ <x1>n[     34125]:<x2>n[     39025]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   11]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X6        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     32975]:<SideP2>n[     34125]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   13]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X7        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     39025]:<SideP2>n[     40175]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    6]:<Num>n[    7]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G22       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4900]:
+ <x1>n[     40175]:<x2>n[     45075]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   13]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X7        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     39025]:<SideP2>n[     40175]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   15]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X8        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     45075]:<SideP2>n[     46225]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    7]:<Num>n[    8]:<ParentBlockNum>n[    1]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G23       ]:
+ <MainAxisName>s[Y1        ]:<MainDivideType>n[  1]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4665]:
+ <x1>n[     46225]:<x2>n[     50890]:<y1>n[      2350]:<y2>n[      3050]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   15]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X8        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     45075]:<SideP2>n[     46225]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   17]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X9        ]:<SideDivideType>n[  1]:<SideDivide>n[   90]:<SideP1>n[     50890]:<SideP2>n[     51940]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    8]:<Num>n[   17]:<ParentBlockNum>n[    3]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G31       ]:
+ <MainAxisName>s[X1        ]:<MainDivideType>n[  1]:<MainDivide>n[   90]:
+ <Level>n[ -100]:<Length>n[10950]:
+ <x1>n[      2910]:<x2>n[      3310]:<y1>n[      3050]:<y2>n[     14000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    1]:<SideType>n[  0]:<Width>n[  400]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    2]:<SideType>n[  0]:<Width>n[  400]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[  350]:<SideP1>n[     14000]:<SideP2>n[     14900]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[    9]:<Num>n[   18]:<ParentBlockNum>n[    3]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[CG23      ]:
+ <MainAxisName>s[X1        ]:<MainDivideType>n[  0]:<MainDivide>n[  475]:
+ <Level>n[    0]:<Length>n[ 1940]:
+ <x1>n[      3475]:<x2>n[      3925]:<y1>n[     14900]:<y2>n[     16840]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    2]:<SideType>n[  0]:<Width>n[  450]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[  350]:<SideP1>n[     14000]:<SideP2>n[     14900]:
+  <SidePos>n[  0]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  2]:<SideNum>n[   -1]:<SideType>n[  1]:<Width>n[  450]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  1]:<SideDivide>n[ 2490]:<SideP1>n[     16840]:<SideP2>n[     16840]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    2]:<CantyTeiUwaPriL1>n[   35]:<CantyTeiUwaPriL2>n[   10]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[  100]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    2]:<CantyTeiUwaSecL1>n[   35]:<CantyTeiUwaSecL2>n[   10]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[  100]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    7]:<CantyTeiShitaPriL1>n[   30]:<CantyTeiShitaPriL2>n[   10]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[  100]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    7]:<CantyTeiShitaSecL1>n[   30]:<CantyTeiShitaSecL2>n[   10]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[  100]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[ 15]:<CantySentanNige>n[120]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   10]:<Num>n[   19]:<ParentBlockNum>n[    4]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G32       ]:
+ <MainAxisName>s[X2        ]:<MainDivideType>n[  2]:<MainDivide>n[  175]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[      9125]:<x2>n[      9475]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    3]:<SideType>n[  0]:<Width>n[  350]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    4]:<SideType>n[  0]:<Width>n[  350]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  500]:
++++<No.>n[   11]:<Num>n[   20]:<ParentBlockNum>n[    5]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G32       ]:
+ <MainAxisName>s[X3        ]:<MainDivideType>n[  2]:<MainDivide>n[   90]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     15140]:<x2>n[     15490]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    5]:<SideType>n[  0]:<Width>n[  350]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    6]:<SideType>n[  0]:<Width>n[  350]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   12]:<Num>n[   21]:<ParentBlockNum>n[    5]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[CG22      ]:
+ <MainAxisName>s[X3        ]:<MainDivideType>n[  2]:<MainDivide>n[   90]:
+ <Level>n[ -100]:<Length>n[ 1550]:
+ <x1>n[     15140]:<x2>n[     15490]:<y1>n[     15200]:<y2>n[     16750]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    6]:<SideType>n[  0]:<Width>n[  350]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  0]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  2]:<SideNum>n[   -1]:<SideType>n[  1]:<Width>n[  350]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  1]:<SideDivide>n[ 2400]:<SideP1>n[     16750]:<SideP2>n[     16750]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    2]:<CantyTeiUwaPriL1>n[   35]:<CantyTeiUwaPriL2>n[   10]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[  100]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    2]:<CantyTeiUwaSecL1>n[   35]:<CantyTeiUwaSecL2>n[   10]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[  100]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    7]:<CantyTeiShitaPriL1>n[   30]:<CantyTeiShitaPriL2>n[   10]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[  100]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    7]:<CantyTeiShitaSecL1>n[   30]:<CantyTeiShitaSecL2>n[   10]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[  100]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[ 15]:<CantySentanNige>n[120]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  350]:
++++<No.>n[   13]:<Num>n[   22]:<ParentBlockNum>n[    6]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G33       ]:
+ <MainAxisName>s[X4        ]:<MainDivideType>n[  2]:<MainDivide>n[  250]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     21150]:<x2>n[     21650]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    7]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    8]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  600]:
++++<No.>n[   14]:<Num>n[   23]:<ParentBlockNum>n[    6]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[CG22      ]:
+ <MainAxisName>s[X4        ]:<MainDivideType>n[  2]:<MainDivide>n[  175]:
+ <Level>n[ -100]:<Length>n[ 1550]:
+ <x1>n[     21225]:<x2>n[     21575]:<y1>n[     15200]:<y2>n[     16750]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    8]:<SideType>n[  0]:<Width>n[  350]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  0]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  2]:<SideNum>n[   -1]:<SideType>n[  1]:<Width>n[  350]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  1]:<SideDivide>n[ 2400]:<SideP1>n[     16750]:<SideP2>n[     16750]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    2]:<CantyTeiUwaPriL1>n[   35]:<CantyTeiUwaPriL2>n[   10]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[  100]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    2]:<CantyTeiUwaSecL1>n[   35]:<CantyTeiUwaSecL2>n[   10]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[  100]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    7]:<CantyTeiShitaPriL1>n[   30]:<CantyTeiShitaPriL2>n[   10]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[  100]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    7]:<CantyTeiShitaSecL1>n[   30]:<CantyTeiShitaSecL2>n[   10]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[  100]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[ 15]:<CantySentanNige>n[120]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  350]:
++++<No.>n[   15]:<Num>n[   24]:<ParentBlockNum>n[    7]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G33       ]:
+ <MainAxisName>s[X5        ]:<MainDivideType>n[  2]:<MainDivide>n[  250]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     27250]:<x2>n[     27750]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    9]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   10]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  500]:
++++<No.>n[   16]:<Num>n[   25]:<ParentBlockNum>n[    8]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G33       ]:
+ <MainAxisName>s[X6        ]:<MainDivideType>n[  2]:<MainDivide>n[  250]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     33300]:<x2>n[     33800]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   11]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   12]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  500]:
++++<No.>n[   17]:<Num>n[   26]:<ParentBlockNum>n[    9]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G33       ]:
+ <MainAxisName>s[X7        ]:<MainDivideType>n[  2]:<MainDivide>n[  250]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     39350]:<x2>n[     39850]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   13]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   14]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  500]:
++++<No.>n[   18]:<Num>n[   27]:<ParentBlockNum>n[   10]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G33       ]:
+ <MainAxisName>s[X8        ]:<MainDivideType>n[  2]:<MainDivide>n[  250]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     45400]:<x2>n[     45900]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   15]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   16]:<SideType>n[  0]:<Width>n[  500]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  500]:
++++<No.>n[   19]:<Num>n[   28]:<ParentBlockNum>n[   11]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[G31       ]:
+ <MainAxisName>s[X9        ]:<MainDivideType>n[  2]:<MainDivide>n[   90]:
+ <Level>n[ -100]:<Length>n[11250]:
+ <x1>n[     51540]:<x2>n[     51940]:<y1>n[      3050]:<y2>n[     14300]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   17]:<SideType>n[  0]:<Width>n[  400]:
+  <SideAxisName>s[Y1        ]:<SideDivideType>n[  1]:<SideDivide>n[   50]:<SideP1>n[      2100]:<SideP2>n[      3050]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   18]:<SideType>n[  0]:<Width>n[  400]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  1]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   20]:<Num>n[   29]:<ParentBlockNum>n[    4]:<FlorName>s[2SL       ]:<Dir>n[  1]:<ListName>s[CG23      ]:
+ <MainAxisName>s[X2        ]:<MainDivideType>n[  3]:<MainDivide>n[  125]:
+ <Level>n[    0]:<Length>n[ 1640]:
+ <x1>n[      8725]:<x2>n[      9175]:<y1>n[     15200]:<y2>n[     16840]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    4]:<SideType>n[  0]:<Width>n[  450]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  2]:<SideDivide>n[   50]:<SideP1>n[     14300]:<SideP2>n[     15200]:
+  <SidePos>n[  0]:<SidePosition>n[  8]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  2]:<SideNum>n[   -1]:<SideType>n[  1]:<Width>n[  450]:
+  <SideAxisName>s[Y2        ]:<SideDivideType>n[  1]:<SideDivide>n[ 2490]:<SideP1>n[     16840]:<SideP2>n[     16840]:
+  <SidePos>n[  1]:<SidePosition>n[  8]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    2]:<CantyTeiUwaPriL1>n[   35]:<CantyTeiUwaPriL2>n[   10]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[  100]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    2]:<CantyTeiUwaSecL1>n[   35]:<CantyTeiUwaSecL2>n[   10]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[  100]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    7]:<CantyTeiShitaPriL1>n[   30]:<CantyTeiShitaPriL2>n[   10]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[  100]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    7]:<CantyTeiShitaSecL1>n[   30]:<CantyTeiShitaSecL2>n[   10]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[  100]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[ 15]:<CantySentanNige>n[120]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[  350]:
++++<No.>n[   21]:<Num>n[   30]:<ParentBlockNum>n[   13]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[B22       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  3]:<MainDivide>n[ 2240]:
+ <Level>n[    0]:<Length>n[ 4800]:
+ <x1>n[      3925]:<x2>n[      8725]:<y1>n[     16590]:<y2>n[     16840]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  130]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  1]:<SideNum>n[   18]:<SideType>n[  0]:<Width>n[  250]:
+  <SideAxisName>s[X1        ]:<SideDivideType>n[  3]:<SideDivide>n[  475]:<SideP1>n[      3475]:<SideP2>n[      3925]:
+  <SidePos>n[  1]:<SidePosition>n[ 10]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  1]:<SideNum>n[   29]:<SideType>n[  0]:<Width>n[  250]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  0]:<SideDivide>n[  125]:<SideP1>n[      8725]:<SideP2>n[      9175]:
+  <SidePos>n[  1]:<SidePosition>n[ 10]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   22]:<Num>n[   31]:<ParentBlockNum>n[   14]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[B21       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  3]:<MainDivide>n[ 2150]:
+ <Level>n[ -100]:<Length>n[ 5735]:
+ <x1>n[     15490]:<x2>n[     21225]:<y1>n[     16500]:<y2>n[     16750]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  130]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  1]:<SideNum>n[   21]:<SideType>n[  0]:<Width>n[  250]:
+  <SideAxisName>s[X3        ]:<SideDivideType>n[  1]:<SideDivide>n[   90]:<SideP1>n[     15140]:<SideP2>n[     15490]:
+  <SidePos>n[  1]:<SidePosition>n[ 10]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 38]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 38]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  1]:<SideNum>n[   23]:<SideType>n[  0]:<Width>n[  250]:
+  <SideAxisName>s[X4        ]:<SideDivideType>n[  1]:<SideDivide>n[  175]:<SideP1>n[     21225]:<SideP2>n[     21575]:
+  <SidePos>n[  1]:<SidePosition>n[ 10]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 38]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  5]:<TeityakuL1>n[ 25]:<TeityakuL2>n[ 38]:<TeityakuL3>n[  0]:<TeityakuNige>n[100]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  2]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   23]:<Num>n[   38]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G24       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  1]:<MainDivide>n[  350]:
+ <Level>n[    0]:<Length>n[ 4800]:
+ <x1>n[      3925]:<x2>n[      8725]:<y1>n[     14000]:<y2>n[     14700]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    2]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X1        ]:<SideDivideType>n[  2]:<SideDivide>n[   90]:<SideP1>n[      2910]:<SideP2>n[      3925]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[ 2640]:<SlantSideRy1>n[14217]:<SlantSideRx2>n[ 3650]:<SlantSideRy2>n[14299]:<SlantSideWidth>n[ 1015]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    4]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[      8725]:<SideP2>n[      9875]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[ 8859]:<SlantSideRy1>n[14670]:<SlantSideRx2>n[10009]:<SlantSideRy2>n[14716]:<SlantSideWidth>n[ 1150]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[3d        ]:<DaboNameCenter>s[3d        ]:<DaboNameEnd>s[3d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  1]:<OrderDirection>n[  0]:
+<rx1>n[ 3900]:<ry1>n[14548]:<rx2>n[ 8736]:<ry2>n[14649]:
+<Uchinori>n[ 4837]:
+<BodyWid>n[  700]:
++++<No.>n[   24]:<Num>n[   39]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G25       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4950]:
+ <x1>n[      9875]:<x2>n[     14825]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    4]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[      8725]:<SideP2>n[      9875]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[ 8859]:<SlantSideRy1>n[14670]:<SlantSideRx2>n[10009]:<SlantSideRy2>n[14716]:<SlantSideWidth>n[ 1150]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    6]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X3        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     14825]:<SideP2>n[     15975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   25]:<Num>n[   40]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G25A      ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4850]:
+ <x1>n[     15975]:<x2>n[     20825]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    6]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X3        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     14825]:<SideP2>n[     15975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[    8]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X4        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     20825]:<SideP2>n[     21975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   26]:<Num>n[   41]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G25       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4950]:
+ <x1>n[     21975]:<x2>n[     26925]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[    8]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X4        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     20825]:<SideP2>n[     21975]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   10]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X5        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     26925]:<SideP2>n[     28075]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   27]:<Num>n[   42]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G25       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4900]:
+ <x1>n[     28075]:<x2>n[     32975]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   10]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X5        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     26925]:<SideP2>n[     28075]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   12]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X6        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     32975]:<SideP2>n[     34125]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   28]:<Num>n[   43]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G25       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4900]:
+ <x1>n[     34125]:<x2>n[     39025]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   12]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X6        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     32975]:<SideP2>n[     34125]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   14]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X7        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     39025]:<SideP2>n[     40175]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   29]:<Num>n[   44]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G25       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4900]:
+ <x1>n[     40175]:<x2>n[     45075]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   14]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X7        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     39025]:<SideP2>n[     40175]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   16]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X8        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     45075]:<SideP2>n[     46225]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   30]:<Num>n[   45]:<ParentBlockNum>n[   19]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[G26       ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  2]:<MainDivide>n[   50]:
+ <Level>n[    0]:<Length>n[ 4615]:
+ <x1>n[     46225]:<x2>n[     50840]:<y1>n[     14300]:<y2>n[     15000]:
+<KaburiWidType>n[  1]:<KaburiWidB>n[  140]:<KaburiHightType>n[  0]:<KaburiHightB>n[  140]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  0]:<SideNum>n[   16]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X8        ]:<SideDivideType>n[  1]:<SideDivide>n[  575]:<SideP1>n[     45075]:<SideP2>n[     46225]:
+  <SidePos>n[  0]:<SidePosition>n[  5]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  0]:<SideNum>n[   18]:<SideType>n[  0]:<Width>n[  700]:
+  <SideAxisName>s[X9        ]:<SideDivideType>n[  1]:<SideDivide>n[   90]:<SideP1>n[     50840]:<SideP2>n[     51940]:
+  <SidePos>n[  1]:<SidePosition>n[  4]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[ 13]:<TeityakuL1>n[ 35]:<TeityakuL2>n[ 10]:<TeityakuL3>n[  0]:<TeityakuNige>n[ 50]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 20]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[ 25]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    0]:<CantyTeiUwaPriL1>n[    0]:<CantyTeiUwaPriL2>n[    0]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[    0]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    0]:<CantyTeiUwaSecL1>n[    0]:<CantyTeiUwaSecL2>n[    0]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[    0]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    0]:<CantyTeiShitaPriL1>n[    0]:<CantyTeiShitaPriL2>n[    0]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[    0]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    0]:<CantyTeiShitaSecL1>n[    0]:<CantyTeiShitaSecL2>n[    0]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[    0]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[  0]:<CantySentanNige>n[  0]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   31]:<Num>n[   46]:<ParentBlockNum>n[   20]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[KCB22     ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  3]:<MainDivide>n[ 3390]:
+ <Level>n[    0]:<Length>n[ 1040]:
+ <x1>n[      8260]:<x2>n[      9300]:<y1>n[     17740]:<y2>n[     17960]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  130]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  2]:<SideNum>n[   -1]:<SideType>n[  1]:<Width>n[  220]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  0]:<SideDivide>n[ 1040]:<SideP1>n[      8260]:<SideP2>n[      8260]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  1]:<SideNum>n[   -1]:<SideType>n[  0]:<Width>n[  220]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  3]:<SideDivide>n[    0]:<SideP1>n[      9300]:<SideP2>n[     11170]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    2]:<CantyTeiUwaPriL1>n[   35]:<CantyTeiUwaPriL2>n[   10]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[  100]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    2]:<CantyTeiUwaSecL1>n[   35]:<CantyTeiUwaSecL2>n[   10]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[  100]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    7]:<CantyTeiShitaPriL1>n[   30]:<CantyTeiShitaPriL2>n[   10]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[  100]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    7]:<CantyTeiShitaSecL1>n[   30]:<CantyTeiShitaSecL2>n[   10]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[  100]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[ 15]:<CantySentanNige>n[120]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:
++++<No.>n[   32]:<Num>n[   47]:<ParentBlockNum>n[   20]:<FlorName>s[2SL       ]:<Dir>n[  0]:<ListName>s[KCB21     ]:
+ <MainAxisName>s[Y2        ]:<MainDivideType>n[  3]:<MainDivide>n[ 3390]:
+ <Level>n[    0]:<Length>n[  820]:
+ <x1>n[     11170]:<x2>n[     11990]:<y1>n[     17740]:<y2>n[     17940]:
+<KaburiWidType>n[  0]:<KaburiWidB>n[  100]:<KaburiHightType>n[  0]:<KaburiHightB>n[  130]:<KaburiHightLow>n[    0]:
+<ConstructionSection>n[  0]:
+ ---<Div>n[  0]:
+  <ObjectType>n[  1]:<SideNum>n[   -1]:<SideType>n[  0]:<Width>n[  200]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  3]:<SideDivide>n[    0]:<SideP1>n[      9300]:<SideP2>n[     11170]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---<Div>n[  1]:
+  <ObjectType>n[  2]:<SideNum>n[   -1]:<SideType>n[  1]:<Width>n[  200]:
+  <SideAxisName>s[X2        ]:<SideDivideType>n[  1]:<SideDivide>n[ 2690]:<SideP1>n[     11990]:<SideP2>n[     11990]:
+  <SidePos>n[  1]:<SidePosition>n[  0]:
+<SideUseTeityakuType>n[  0]:
+  <UwaShita>n[ 0]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+  <UwaShita>n[ 1]:
+   <Order>n[ 0]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 1]:<TeityakuType>n[  0]:<TeityakuL1>n[  0]:<TeityakuL2>n[  0]:<TeityakuL3>n[  0]:<TeityakuNige>n[  0]:<TeityakuNigeType>n[  0]:
+   <Order>n[ 0]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <Order>n[ 1]:<YotyouLoPos>n[  0]:<Yotyou_dPos>f[0.000000]:<YotyouLen>n[  0]:
+   <HaunchType>n[  0]:<HaunchTrapezoidRange>n[    0]:
+   <StirrupUchinoriEnable>n[  0]:<StirrupUchinoriRange>n[    0]:
+<SlantSideRx1>n[    0]:<SlantSideRy1>n[    0]:<SlantSideRx2>n[    0]:<SlantSideRy2>n[    0]:<SlantSideWidth>n[    0]:<SlantSideIsCantilever>n[  0]:<SlantSideCoreDivideType>n[  1]:
+ ---Canty
+  <CantyTeiUwaPriType>n[    2]:<CantyTeiUwaPriL1>n[   35]:<CantyTeiUwaPriL2>n[   10]:<CantyTeiUwaPriL3>n[    0]:<CantyTeiUwaPriNige>n[  100]:<CantyTeiUwaPriNigeType>n[    0]:
+  <CantyTeiUwaSecType>n[    2]:<CantyTeiUwaSecL1>n[   35]:<CantyTeiUwaSecL2>n[   10]:<CantyTeiUwaSecL3>n[    0]:<CantyTeiUwaSecNige>n[  100]:<CantyTeiUwaSecNigeType>n[    0]:
+  <CantyTeiShitaPriType>n[    7]:<CantyTeiShitaPriL1>n[   30]:<CantyTeiShitaPriL2>n[   10]:<CantyTeiShitaPriL3>n[    0]:<CantyTeiShitaPriNige>n[  100]:<CantyTeiShitaPriNigeType>n[    0]:
+  <CantyTeiShitaSecType>n[    7]:<CantyTeiShitaSecL1>n[   30]:<CantyTeiShitaSecL2>n[   10]:<CantyTeiShitaSecL3>n[    0]:<CantyTeiShitaSecNige>n[  100]:<CantyTeiShitaSecNigeType>n[    0]:
+  <CantyYotyouLoPos>n[  0]:<CantyYotyouLen>n[ 15]:<CantySentanNige>n[120]:
+ ---StrUtitugi
+  <StrUtitugiExist>n[    0]:<StrUtitugiJointLenght>n[   40]:<StrUtitugiTaiatsu>n[  300]:
+<StrUtitugiMode>n[    0]:
+<StrUtitugi_Side>n[    0]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    1]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_Side>n[    2]:<StrUtitugi_Dansu>n[    1]:<StrUtitugi_Distance>n[  100]:<StrUtitugi_JointLength>n[    0]:
+<StrUtitugi_PositionCount>n[    0]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    1]:<StrUtitugi_PositionH>n[    0]:
+<StrUtitugi_PositionCount>n[    2]:<StrUtitugi_PositionH>n[    0]:
+ ---DaboName
+<DaboNameStart>s[4d        ]:<DaboNameCenter>s[4d        ]:<DaboNameEnd>s[4d        ]:
+<DaboNameStart_Truriage>s[4d        ]:<DaboNameCenter_Truriage>s[4d        ]:<DaboNameEnd_Truriage>s[4d        ]:
+<DaboNameStart_Habadome>s[4d        ]:<DaboNameCenter_Habadome>s[4d        ]:<DaboNameEnd_Habadome>s[4d        ]:
+<CouplerType>n[    1]:
+<AngleType>n[  0]:<OrderDirection>n[  0]:
+<rx1>n[    0]:<ry1>n[    0]:<rx2>n[    0]:<ry2>n[    0]:
+<Uchinori>n[    0]:
+<BodyWid>n[    0]:

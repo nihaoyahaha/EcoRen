@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{79AB1307-FC24-43AF-825A-763550DEF028}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ATSTextBox</RootNamespace>
+    <AssemblyName>ATSTextBox</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'DLL|AnyCPU'">
+    <OutputPath>bin\DLL\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ATSCommon, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ATSCommon\bin\Release\ATSCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="ATSGraphics, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ATSGraphics\bin\Release\ATSGraphics.dll</HintPath>
+    </Reference>
+    <Reference Include="ATSTools">
+      <HintPath>..\ATSTools\bin\Release\ATSTools.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ATSCheckButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ATSTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ATSTextBox.Designer.cs">
+      <DependentUpon>ATSTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CheckedGroupBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="KeijouComboBox_DansaHari.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="KeijouComboBox_DansaHari.Designer.cs">
+      <DependentUpon>KeijouComboBox_DansaHari.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MousePanelControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MousePanelControl.Designer.cs">
+      <DependentUpon>MousePanelControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MyComboBox.Designer.cs">
+      <DependentUpon>MyComboBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyLetterBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MyNumericTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MyPathBoxControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MyPathBoxControl.Designer.cs">
+      <DependentUpon>MyPathBoxControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyTextBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="MyTextBox.Designer.cs">
+      <DependentUpon>MyTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyTreeView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="NumTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="NumTextBox.Designer.cs">
+      <DependentUpon>NumTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PitchTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PitchTextBox.Designer.cs">
+      <DependentUpon>PitchTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RingNumControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="RingNumControl.Designer.cs">
+      <DependentUpon>RingNumControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RingPitchControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="RingPitchControl.Designer.cs">
+      <DependentUpon>RingPitchControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RingStrongDmControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="RingStrongDmControl.Designer.cs">
+      <DependentUpon>RingStrongDmControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ScaleTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ScaleTextBox.Designer.cs">
+      <DependentUpon>ScaleTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StrongDmControl_MkII.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="StrongDmControl_MkII.Designer.cs">
+      <DependentUpon>StrongDmControl_MkII.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StrongDmTextBoxControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="StrongDmTextBoxControl.Designer.cs">
+      <DependentUpon>StrongDmTextBoxControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StrongTextBoxForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StrongTextBoxForm.Designer.cs">
+      <DependentUpon>StrongTextBoxForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StrongTextBoxForm_MkII.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StrongTextBoxForm_MkII.Designer.cs">
+      <DependentUpon>StrongTextBoxForm_MkII.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TeityakuTextBox.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TeityakuTextBox.Designer.cs">
+      <DependentUpon>TeityakuTextBox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TextBoxs.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="KeijouComboBox_DansaHari.resx">
+      <DependentUpon>KeijouComboBox_DansaHari.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MousePanelControl.resx">
+      <DependentUpon>MousePanelControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MyPathBoxControl.resx">
+      <DependentUpon>MyPathBoxControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NumTextBox.resx">
+      <DependentUpon>NumTextBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PitchTextBox.resx">
+      <DependentUpon>PitchTextBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RingNumControl.resx">
+      <DependentUpon>RingNumControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RingPitchControl.resx">
+      <DependentUpon>RingPitchControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RingStrongDmControl.resx">
+      <DependentUpon>RingStrongDmControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ScaleTextBox.resx">
+      <DependentUpon>ScaleTextBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StrongDmControl_MkII.resx">
+      <DependentUpon>StrongDmControl_MkII.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StrongDmTextBoxControl.resx">
+      <DependentUpon>StrongDmTextBoxControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StrongTextBoxForm.resx">
+      <DependentUpon>StrongTextBoxForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StrongTextBoxForm_MkII.resx">
+      <DependentUpon>StrongTextBoxForm_MkII.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TeityakuTextBox.resx">
+      <DependentUpon>TeityakuTextBox.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows インストーラー 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

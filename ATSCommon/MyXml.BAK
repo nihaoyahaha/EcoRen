@@ -1,0 +1,127 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+
+using System.Xml;
+using System.Diagnostics;
+
+namespace GoblinXml
+{
+	public class GXml
+	{
+		private XmlDocument _XDoc;
+
+		public GXml()
+		{
+			_XDoc = new XmlDocument();
+		}
+
+		#region 書き出し
+
+		/// <summary>
+		/// XML書き出しのスタート
+		/// </summary>
+		/// <param name="rootTagName"></param>
+		/// <returns></returns>
+		public XmlElement StartXML(string rootTagName)
+		{
+			XmlDeclaration XDec = _XDoc.CreateXmlDeclaration("1.0", "UTF-8", null);
+			XmlElement RootElement = _XDoc.CreateElement(rootTagName);
+			_XDoc.AppendChild(XDec);
+			_XDoc.AppendChild(RootElement);
+
+			return RootElement;
+		}
+
+		public XmlElement AddElement(XmlElement Parent, string TagName)
+		{
+			XmlElement element = _XDoc.CreateElement(TagName);
+			Parent.AppendChild(element);
+
+			return element;
+		}
+
+
+		public XmlElement AddElement<T>(XmlElement Parent, string TagName,T value)
+		{
+			XmlElement element=_XDoc.CreateElement(TagName);
+			Parent.AppendChild(element);
+			element.InnerText = value.ToString();
+
+			return element;
+		}
+
+		public void AddAttlibute(XmlElement Element, string Attlibute, string value)
+		{
+			XmlAttribute att = _XDoc.CreateAttribute(Attlibute);
+			att.InnerText = value;
+			Element.Attributes.Append(att);
+		}
+
+		public void Save(string Filename)
+		{
+			_XDoc.Save(Filename);
+		}
+
+		#endregion
+
+
+		#region 読み込み
+		
+		public XmlElement Load(string Filename)
+		{
+			_XDoc.Load(Filename);
+			return _XDoc.DocumentElement;
+		}
+
+		public XmlElement ReadElement(XmlElement Parent, string TagName)
+		{
+			XmlElement element = (XmlElement)Parent.GetElementsByTagName(TagName).Item(0);
+			return element;
+		}
+
+
+		public void ReadElement(XmlElement Parent, string TagName, out int Value)
+		{
+			XmlElement element=(XmlElement) Parent.GetElementsByTagName(TagName).Item(0);
+			string str = element.InnerText;
+
+			int.TryParse(str, out Value);
+		}
+
+		public void ReadElement(XmlElement Parent, string TagName, out double Value)
+		{
+			XmlElement element = (XmlElement)Parent.GetElementsByTagName(TagName).Item(0);
+			string str = element.InnerText;
+
+			double.TryParse(str, out Value);
+		}
+
+		public void ReadElement(XmlElement Parent, string TagName, out string Value)
+		{
+			XmlElement element = (XmlElement)Parent.GetElementsByTagName(TagName).Item(0);
+			if (element == null)
+			{
+				Value = "";
+			}
+			else
+			{
+				Value = element.InnerText;
+			}
+		}
+
+		public List<XmlElement> ReadElements(XmlElement Parent, string TagName)
+		{
+			List<XmlElement> Elements = new List<XmlElement>();
+			XmlNodeList Nodes = Parent.GetElementsByTagName(TagName);
+			foreach (XmlNode node in Nodes)
+			{
+				Elements.Add((XmlElement)node);
+			}
+			return Elements;
+		}
+
+		#endregion
+	}
+}

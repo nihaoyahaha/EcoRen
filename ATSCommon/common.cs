@@ -1,0 +1,211 @@
+﻿using System;
+using System.Collections.Generic;
+
+using System.Text;
+
+namespace ATSCommon
+{
+	public enum JointType
+	{
+		Kasane = 0, Assetsu = 1, Machine = 2, Yousetu = 3, Tokushu = 4, LapHook = 5,
+		Ace = 6, Epoch = 7, Boltops = 8, TopsJoint = 9, EGJoint = 10, FreeF = 11, FreeFS = 12, Relay = 13
+	}
+	public enum CouplerType { None = 0, Ace = 1, Epoch = 2, Boltops = 3, TopsJoint = 4, Relay = 5 } 
+
+	//キャンティの先端タイプ
+	public enum CantiTipTypes { Straight = 0, Anchor = 1, AncHook = 2, CenterLap = 3, ShortLap = 4, Hook = 5 }
+	public enum CantiHaraTipType { Dakiawase = 0, Straight = 1 }
+
+	/// <summary>
+	/// 共通使用定数の構造体
+	/// </summary>
+	public struct c
+	{
+		///////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 共通
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+
+		public const int START = 0;
+		public const int END = 1;
+		public const int X = 0;
+		public const int Y = 1;
+		public const int UWA = 0;
+		public const int SHITA = 1;
+		public const int PRI = 0;
+		public const int SEC = 1;
+		////////////////////////////////
+		// リストの編集モード
+		public const int NEW_CREATE = 0; //新規作成
+		public const int READ_MODIFY = 1; //読み込んで編集
+
+		////////////////////////////////
+		////鉄筋形状
+		public const int ROD_Z = 100;
+		public const int ROD_H = 101;
+		public const int ROD_L135 = 102;
+		public const int ROD_L = 103;
+		public const int ROD_L90 = 104;
+		public const int ROD_BR = 105;
+		public const int ROD_U90 = 106;
+		public const int ROD_U180 = 107;
+		public const int ROD_U135 = 108;
+		public const int ROD_U110 = 109;
+		public const int ROD_E = 110;
+		public const int ROD_AH = 111;
+		public const int ROD_BE = 112;
+		public const int ROD_T = 113;
+		public const int ROD_F = 114;
+		public const int ROD_AG = 115;
+		public const int ROD_AD = 200;
+		public const int ROD_DoubleAnchor = 300;
+
+		public const int ROD_O = 501;
+		public const int ROD_OP = 502;
+
+		public const int ROD_U180F = 1001;
+
+		public const int ROD_YOUSETSU = 2001;
+		public const int ROD_YOTSUWARI = 2002;
+
+		public const int ROD_U180T = 1003;
+
+		// 強度
+		static public string[] StrongList = new string[] { "", "D", "S", "H", "U" };
+
+		// 鉄筋の径の種類の数
+		public const int ROD_KIND_MAX = 12;
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 継手の形状
+		public const int KASANE = 0; //重ね継手
+		public const int ASSETSU = 1; //圧接
+		public const int MACHINE = 2; //機械継手
+		public const int YOUSETSU = 3; //溶接継手
+		public const int TOKUSHU = 4; //特殊継手
+		public const int LAPHOOK = 5; //特殊継手
+
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 軸
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int AXI_MAX = 200; //軸の本数の最大値
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 階
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int FLOR_MAX = 100; //階の最大数
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 梁
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+
+		public const int GIR_LIST_MAX = 2000; //リストの最大値
+		public const int GIR_BODY_MAX = 10000; //梁の躯体の最大値
+		public const int GIR_BLOCK_MAX = 300; //ブロックの最大値
+		//public const int GIR_BLOCK_MAX = 1000; //ブロックの最大値
+		public const int GIR_SPAN_MAX = 50; //ブロック内のスパン数
+		public const int GIR_LIST_GRID_WID = 200; //梁のストライプの最大値 一段に入る鉄筋の最大値
+		public const int GIR_LIST_GRID_HI = 100; //梁のリストのグリッドの高さ
+		public const int GIR_LIST_RODMAX = 500; //梁のリストのロッドデータの最大値
+		public const int GIR_LIST_NAKAGO_MAX = 200; //中ごと幅止めの最大値
+		//public const int GIR_BAIKAKE_MAX = 200; //倍掛けの最大数
+		public const int GIR_BAIKAKE_MAX = 1000; //倍掛けの最大数
+		public const int GIR_LEVEL_MAX = 200; //計算処理する際に使用するレベルのマックス
+
+		public const int GIR_ROD_MAX = 150000; //計算時に確保する鉄筋の最大値
+
+		/////////////////////////////////
+		// 梁のリストの端部指定
+		public const int GL_SIDE_CENTER = 1; //中央
+		public const int GL_SIDE_SIDE = 2; //端部
+		public const int GL_SIDE_IN = 3; //内端
+		public const int GL_SIDE_OUT = 4; //外端
+		public const int GL_SIDE_AXI = 5; //軸端
+		public const int GL_SIDE_GIR = 6; //梁端
+		public const int GL_SIDE_PIL = 7; //柱端
+		public const int GL_SIDE_ROOT = 8;//元端
+		public const int GL_SIDE_TOP = 9;//先端
+
+		public const int GL_SIDE_LEFT = 10;//左端
+		public const int GL_SIDE_RIGHT = 11;//右端
+
+		/////////////////////////////////
+		// 梁のフカシ
+		public const int GIR_FUKASHI_LIST_MAX = 200; //フカシのリストの最大値
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 柱
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int PIL_LIST_MAX = 2000; //リストの最大値
+		public const int PIL_BODY_MAX = 10000; //柱の躯体の最大値
+		//public const int PIL_LIST_GRID_MAX = 50; //柱のリストのグリッドの数50x50
+		public const int PIL_LIST_GRID_MAX = 100; //柱のリストのグリッドの数100x100
+		public const int PIL_HOOP_MAX = 20000; //HOOPの鉄筋の最大数
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 床
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int SLAB_LIST_MAX = 1000; //床リストの最大値
+		public const int SLAB_SIDE_OBJECT_MAX = 10; //床の支持部材の片面の最大値
+		public const int SLAB_MAX = 10000; //床の最大数
+		public const int SLAB_GROUP_MAX = 100; //通すスラブの最大値
+		//public const int SLAB_ROD_MAX = 0; //床の鉄筋の最大数 //廃止
+		public const int SLAB_DANSA_HARI_MAX = 1000; //１フロアの段差梁の躯体数の最大値
+		public const int SLAB_DANSA_LIST_MAX = 100;
+		public const int SHU = 0;
+		public const int HAI = 1;
+		static public string[] SLAB_OBJECT_LIST = new string[] { "一般・耐圧", "IS", "VS", "PS", "US", "DS", "EP", "SB", "MS", "SL", "CS", "SJ", "TR", "NS" };
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 出力関連
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int PRN_WID_X = 4050;
+		public const int PRN_WID_Y = 2820;
+		public const int PRN_DMTX = 30;
+		public const int PRN_DMTY = -2840;
+
+		public const int PRN_RIGHT = 4050;
+		public const int PRN_TOP = 2670;
+		public const int PRN_BASE_LINE = 150;
+		// VB_COM関連でPRNデータの縮尺による不可逆性に対応するため
+		public const int PRN_MAG = 300;
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// 梁出力
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int GIR_PRN_GROUP_MAX = 10000;
+
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		// カプラ
+		////////////////////////////////////////////////////////////////////////////////////////////////////
+		public const int COUPLER_TYPE_MAX = 5;
+
+	}
+
+	public enum MouseMess
+	{
+		LButtonDown, MButtonDown, RButtonDown, XButton1Down, XButton2Down,
+		LButtonUp, MButtonUp, RButtonUp, XButton1Up, XButton2Up, Move, Wheel, Key, KeyDown, KeyUp,
+		LButtonDoubleClick, MButtonDoubleClick, RButtonDoubleClick, None
+	}
+
+	public struct Mes
+	{
+		public const int CLOSE_FORM = 0x0410;
+		public const int INVALIDATE_FORM = 0x0420;
+	}
+}

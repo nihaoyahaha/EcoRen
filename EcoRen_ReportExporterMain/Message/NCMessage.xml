@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<MessageInfo xmlns="./NCMessageSchema.xsd">
+  <!--
+	==================================
+	メッセージ構成説明
+	id:メッセージID
+	
+	msg:メッセージ
+	
+	==================================
+	-->
+
+  <Message id="CM00001" msg="{0}に空白があります。" />
+  <Message id="CM00002" msg="{0}にゼロがあります。" />
+  <Message id="CM00003" msg="{0}に空白があります。帳票作成しますか？" />
+  <Message id="CM00004" msg="{0}にゼロがあります。帳票作成しますか？" />
+  <Message id="CM00005" msg="エレメントデータ取込み成功!" />
+  <Message id="CM00006" msg="csvファイルのエクスポートに成功しました！" />
+  <Message id="CM00007" msg="csvファイルのエクスポートに失敗しました！" />
+  <Message id="CM00008" msg="梁リストの読み込みに失敗しました。" />
+  <Message id="CM00009" msg="積算をエコレンに変換できませんでした！" />
+  <Message id="CM00010" msg="帳票のエクスポートに成功しました！" />
+  <Message id="CM00011" msg="帳票のエクスポートに失敗しました！" />
+  <Message id="CM00012" msg="データを空にすることはできません！" />
+  <Message id="CM00013" msg="データフォルダのパスに空白があると、AutoCadへデータを転送する際に問題が起きます。\nデータフォルダは空白を含まないパスを指定してください。" />
+  <Message id="CM00014" msg="データフォルダを空にすることはできません!" />
+  <Message id="CM00015" msg="基礎正の整数を入力してください!" />
+  <Message id="CM00016" msg="一般階正の整数を入力してください!" />
+  <Message id="CM00017" msg="現場コードを入力してください!" />
+  <Message id="CM00018" msg="現場名称を入力してください!" />
+  <Message id="CM00019" msg="見つかりませんでした。" />
+  <Message id="CM00020" msg="指定されたデータフォルダを利用できません。" />
+  <Message id="CM00021" msg="csvファイルに有効なデータがありません！" />
+  <Message id="" msg="" />
+  <Message id="" msg="" />
+  <Message id="" msg="" />
+  <Message id="" msg="" />
+  
+</MessageInfo>

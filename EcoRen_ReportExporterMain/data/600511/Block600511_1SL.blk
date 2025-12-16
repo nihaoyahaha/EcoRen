@@ -1,0 +1,171 @@
+::GirBlock format Version 1.00::
+<BlockMax>n[   18]:
+-------------------------------------------------------------------------------------------
+<No.>n[    0]:<Num>n[    1]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  0]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    8]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[    1]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[    2]:
+<GirBodyIndex>n[  2]:<GirBodyList>n[    3]:
+<GirBodyIndex>n[  3]:<GirBodyList>n[    4]:
+<GirBodyIndex>n[  4]:<GirBodyList>n[    5]:
+<GirBodyIndex>n[  5]:<GirBodyList>n[    6]:
+<GirBodyIndex>n[  6]:<GirBodyList>n[    7]:
+<GirBodyIndex>n[  7]:<GirBodyList>n[    8]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    1]:<Num>n[    2]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  0]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    8]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[    9]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   10]:
+<GirBodyIndex>n[  2]:<GirBodyList>n[   11]:
+<GirBodyIndex>n[  3]:<GirBodyList>n[   12]:
+<GirBodyIndex>n[  4]:<GirBodyList>n[   13]:
+<GirBodyIndex>n[  5]:<GirBodyList>n[   14]:
+<GirBodyIndex>n[  6]:<GirBodyList>n[   15]:
+<GirBodyIndex>n[  7]:<GirBodyList>n[   16]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    2]:<Num>n[    3]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    2]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   17]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   18]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    3]:<Num>n[    4]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   19]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    4]:<Num>n[    5]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132560367982236362            ]:
+<GirBodyMax>n[    2]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   20]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   21]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    5]:<Num>n[    6]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132560367982236362            ]:
+<GirBodyMax>n[    2]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   22]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   23]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    6]:<Num>n[    7]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   24]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  3]:
+<co>n[  0]:<SBaikakeList>n[    8]:
+<co>n[  1]:<SBaikakeList>n[    9]:
+<co>n[  2]:<SBaikakeList>n[   10]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    7]:<Num>n[    8]:<MotoBlockNum>n[    7]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   25]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    8]:<Num>n[    9]:<MotoBlockNum>n[    7]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   26]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[    9]:<Num>n[   10]:<MotoBlockNum>n[    7]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   27]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   10]:<Num>n[   12]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555156660588215            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   29]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   11]:<Num>n[   13]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  0]:
+<LastModifyTime>s[132555149658873138            ]:
+<GirBodyMax>n[    3]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   30]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   38]:
+<GirBodyIndex>n[  2]:<GirBodyList>n[   31]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   12]:<Num>n[   15]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    2]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   32]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   33]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   13]:<Num>n[   16]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  0]:
+<LastModifyTime>s[132555157073873058            ]:
+<GirBodyMax>n[    2]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   34]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   35]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   14]:<Num>n[   17]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  0]:
+<LastModifyTime>s[132560395324653535            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   36]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   15]:<Num>n[   18]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555148278727981            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   37]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   16]:<Num>n[   19]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555144523552796            ]:
+<GirBodyMax>n[    2]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   39]:
+<GirBodyIndex>n[  1]:<GirBodyList>n[   40]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:
+-------------------------------------------------------------------------------------------
+<No.>n[   17]:<Num>n[   20]:<MotoBlockNum>n[    0]:<Flor>s[1SL       ]:<Dir>n[  1]:
+<LastModifyTime>s[132555911557074676            ]:
+<GirBodyMax>n[    1]:
+<GirBodyIndex>n[  0]:<GirBodyList>n[   41]:
+<BaikakeMax>n[  0]:
+<SBaikakeMax>n[  0]:
+<Layer>n[  0]:<BlockPCType>n[  0]:

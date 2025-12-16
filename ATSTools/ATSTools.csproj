@@ -1,0 +1,350 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{48647235-D517-4911-84A4-06763B1542A8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>ATSTools</RootNamespace>
+    <AssemblyName>ATSTools</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ATSCommon">
+      <HintPath>..\ATSCommon\bin\Release\ATSCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="ATSGraphics">
+      <HintPath>..\ATSGraphics\bin\Release\ATSGraphics.dll</HintPath>
+    </Reference>
+    <Reference Include="DataReadWrite">
+      <HintPath>..\DataReadWrite\bin\Release\Exec\DataReadWrite.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DrawIcons.cs" />
+    <Compile Include="DrawScale.cs" />
+    <Compile Include="DrawSymbol.cs" />
+    <Compile Include="Jpeg\GetJpegFolderPath.cs" />
+    <Compile Include="LevelListAddForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LevelListAddForm.Designer.cs">
+      <DependentUpon>LevelListAddForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LevelListControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="LevelListControl.Designer.cs">
+      <DependentUpon>LevelListControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyBitmap.cs" />
+    <Compile Include="MyCollect.cs" />
+    <Compile Include="MyCursor.cs" />
+    <Compile Include="MyIcon.cs" />
+    <Compile Include="MyTools.cs" />
+    <Compile Include="MyXml.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="SaveWarningForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SaveWarningForm.Designer.cs">
+      <DependentUpon>SaveWarningForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SharFunc.cs" />
+    <Compile Include="Slant.cs" />
+    <Compile Include="UCtrl_FlorSelection.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UCtrl_FlorSelection.Designer.cs">
+      <DependentUpon>UCtrl_FlorSelection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="YotyouTable.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="LevelListAddForm.resx">
+      <DependentUpon>LevelListAddForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LevelListControl.resx">
+      <DependentUpon>LevelListControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SaveWarningForm.resx">
+      <DependentUpon>SaveWarningForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCtrl_FlorSelection.resx">
+      <DependentUpon>UCtrl_FlorSelection.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\CantyDiv_End0.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\CantyDiv_End1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\CantyDiv_Start0.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\CantyDiv_Start1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\CopyCur.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_delete_div.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_x0.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_x1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_x2.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_x3.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_y0.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_y1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_y2.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_div_y3.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_modify_div.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_modify_gir_div.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_2.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_3.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_4.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_5.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_6.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_7.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_8.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_9.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_x1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_x2.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_x3.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_xy.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_y1.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_y2.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cur_new_div_y3.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cursor_d.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cursor_h.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cursor_joint.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cursor_roof_stop.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cursor_sig_copy.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\cursor_target.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\icon_key.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\icon_mouse_j.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\icon_mouse_l.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\icon_mouse_r.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\Icon_Scissors.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\Icon_Yori1.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\Icon_Yori2.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource\Icon_Yori5.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00000.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00001.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00002.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00003.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00004.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00005.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00006.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00007.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00008.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00009.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00010.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00010r.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00011.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00012.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00013.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00014.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00014r.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resource2\ico00015.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\AtsSmal.ico" />
+    <None Include="Resources\ZoomIcon.ico" />
+    <None Include="Resources\SaveExit.bmp" />
+    <None Include="Resources\savedialog.bmp" />
+    <None Include="Resources\Save.bmp" />
+    <None Include="Resources\Return.bmp" />
+    <None Include="Resources\Next.bmp" />
+    <None Include="Resources\ImageUndo.bmp" />
+    <None Include="Resources\ImageOk.bmp" />
+    <None Include="Resources\ImageCloseDialog.bmp" />
+    <None Include="Resources\Image_WarningSmall.bmp" />
+    <None Include="Resources\Image_OkSmall.bmp" />
+    <None Include="Resources\Image_Closs.bmp" />
+    <None Include="Resources\Image_BadLink.bmp" />
+    <None Include="Resources\icon_Plus.ico" />
+    <None Include="Resources\Icon_PanelWait.ico" />
+    <None Include="Resources\icon_mouse2_r.ico" />
+    <None Include="Resources\icon_mouse2_l.ico" />
+    <None Include="Resources\icon_erase.ico" />
+    <None Include="Resources\Icon_CountUp.ico" />
+    <None Include="Resources\Icon_CountDown.ico" />
+    <None Include="Resources\icon_config.ico" />
+    <None Include="Resources\Icon_BadLink.ico" />
+    <None Include="Resources\Folder.bmp" />
+    <None Include="Resources\EditPaper.ico" />
+    <None Include="Resources\Close.bmp" />
+    <None Include="Resources\BackFolder.bmp" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

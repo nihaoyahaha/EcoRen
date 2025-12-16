@@ -1,0 +1,155 @@
+:: PilSpec format Version 1.00 ::
+<RleaseVersion>n[  2]:
+------------------------------------------------------------------------------------------
+<HoopKeijou_1>n[ 2001]:<HoopKeijou_2>n[   -1]:<HoopKeijouShiguchi_1>n[  100]:<HoopKeijouShiguchi_2>n[   -1]:<HoopKeijouBase_1>n[  100]:<HoopKeijouBase_2>n[   -1]:
+------------------------------------------------------------------------------------------
+<HoopNakagoKeijou2>n[  113]:<HoopNakagoKeijou4_1>n[  100]:<HoopNakagoKeijou4_2>n[   -1]:
+------------------------------------------------------------------------------------------
+<HoopDiagonalKeijou>n[   -1]:
+------------------------------------------------------------------------------------------
+<HoopNumupHoop>n[  0]:<HoopNumupNakagoMain>n[  0]:<HoopNumupNakagoSum>n[  0]:
+------------------------------------------------------------------------------------------
+<HoopYotsuwariLapLen>n[ 15]:
+------------------------------------------------------------------------------------------
+<ShiboriBaseDm>n[    0]:<ShiboriMage1>f[  0.000000]:<ShiboriMage2>f[  0.000000]:
+<ShiboriCutDivide>f[  6.000000]:<ShiboriMagePos>n[   10]:
+------------------------------------------------------------------------------------------
+<TeityakuBaseAncL1>n[   40]:<TeityakuBaseAncL2>n[   10]:<TeityakuBaseAncL3>n[  300]:
+<TeityakuShiboriAncL1>n[   40]:<TeityakuShiboriAncL2>n[   10]:<TeityakuShiboriAncL3>n[    0]:
+<TeityakuUperSashiL1>n[   40]:<TeityakuUperSashiL2>n[    0]:<TeityakuUperSashiL3>n[  400]:
+<TeityakuDownSashiL1>n[   40]:<TeityakuDownSashiL2>n[    0]:<TeityakuDownSashiL3>n[  400]:
+<TeityakuUperYotyouL1>n[   20]:<TeityakuUperYotyouL2>n[    0]:
+<TeityakuDownYotyouL1>n[   20]:<TeityakuDownYotyouL2>n[    0]:
+<TeityakuNigeBase>n[  100]:<TeityakuNigeShibori>n[   50]:<TeityakuNigeTop>n[   50]:
+<TeityakuH1>n[    1]:<TeityakuH2>n[    2]:
+------------------------------------------------------------------------------------------
+<TeityakuTypeBase>n[  1]:<TeityakuTypeShibori>n[  3]:<TeityakuTypeTop>n[  1]:
+------------------------------------------------------------------------------------------
+<KaburiSekisan>n[        40]:
+------------------------------------------------------------------------------------------
+<ShiguchiHani>n[  1]:<ShiguchiRefGir>n[  0]:
+<ShiguchiPitchType>n[  0]:<ShiguchiPitch>n[    0]:
+<ShiguchiARefList>n[  0]:<ShiguchiAPitchType>n[  0]:<ShiguchiAPitch>n[    0]:
+<ShiguchiBPitchType>n[  0]:<ShiguchiBPitch>n[    0]:
+<ShiguchiBaseRefMode>n[  0]:
+<ShiguchiPilBodyGirLayer>n[  0]:
+------------------------------------------------------------------------------------------
+<JointPosType>n[  0]:<JointPosNormal>n[ 1050]:<JointPosBase>n[ 1050]:
+<JointLapDontsukeEnable>n[  0]:<JointLapDontsukeType>n[    1]:
+<AssetsuKeitigaiMode>n[  1]:<AssetsuKeitigaiLength>n[    8]:
+------------------------------------------------------------------------------------------
+<st>n[  0]:<r>n[  0]:<JointTypeAtRod>n[    0]:
+<st>n[  0]:<r>n[  1]:<JointTypeAtRod>n[    0]:
+<st>n[  0]:<r>n[  2]:<JointTypeAtRod>n[    0]:
+<st>n[  0]:<r>n[  3]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[  4]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[  5]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[  6]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[  7]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[  8]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[  9]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[ 10]:<JointTypeAtRod>n[    1]:
+<st>n[  0]:<r>n[ 11]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  0]:<JointTypeAtRod>n[    0]:
+<st>n[  1]:<r>n[  1]:<JointTypeAtRod>n[    0]:
+<st>n[  1]:<r>n[  2]:<JointTypeAtRod>n[    0]:
+<st>n[  1]:<r>n[  3]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  4]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  5]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  6]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  7]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  8]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[  9]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[ 10]:<JointTypeAtRod>n[    1]:
+<st>n[  1]:<r>n[ 11]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  0]:<JointTypeAtRod>n[    0]:
+<st>n[  2]:<r>n[  1]:<JointTypeAtRod>n[    0]:
+<st>n[  2]:<r>n[  2]:<JointTypeAtRod>n[    0]:
+<st>n[  2]:<r>n[  3]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  4]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  5]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  6]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  7]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  8]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[  9]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[ 10]:<JointTypeAtRod>n[    1]:
+<st>n[  2]:<r>n[ 11]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  0]:<JointTypeAtRod>n[    0]:
+<st>n[  3]:<r>n[  1]:<JointTypeAtRod>n[    0]:
+<st>n[  3]:<r>n[  2]:<JointTypeAtRod>n[    0]:
+<st>n[  3]:<r>n[  3]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  4]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  5]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  6]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  7]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  8]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[  9]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[ 10]:<JointTypeAtRod>n[    1]:
+<st>n[  3]:<r>n[ 11]:<JointTypeAtRod>n[    1]:
+------------------------------------------------------------------------------------------
+<st>n[  0]:<r>n[  0]:<JointKasaneLength>n[   40]:
+<st>n[  0]:<r>n[  1]:<JointKasaneLength>n[   40]:
+<st>n[  0]:<r>n[  2]:<JointKasaneLength>n[   40]:
+<st>n[  0]:<r>n[  3]:<JointKasaneLength>n[   40]:
+<st>n[  0]:<r>n[  4]:<JointKasaneLength>n[   40]:
+<st>n[  0]:<r>n[  5]:<JointKasaneLength>n[   40]:
+<st>n[  0]:<r>n[  6]:<JointKasaneLength>n[   45]:
+<st>n[  0]:<r>n[  7]:<JointKasaneLength>n[   45]:
+<st>n[  0]:<r>n[  8]:<JointKasaneLength>n[   45]:
+<st>n[  0]:<r>n[  9]:<JointKasaneLength>n[   45]:
+<st>n[  0]:<r>n[ 10]:<JointKasaneLength>n[   45]:
+<st>n[  0]:<r>n[ 11]:<JointKasaneLength>n[   45]:
+<st>n[  1]:<r>n[  0]:<JointKasaneLength>n[   40]:
+<st>n[  1]:<r>n[  1]:<JointKasaneLength>n[   40]:
+<st>n[  1]:<r>n[  2]:<JointKasaneLength>n[   40]:
+<st>n[  1]:<r>n[  3]:<JointKasaneLength>n[   40]:
+<st>n[  1]:<r>n[  4]:<JointKasaneLength>n[   40]:
+<st>n[  1]:<r>n[  5]:<JointKasaneLength>n[   40]:
+<st>n[  1]:<r>n[  6]:<JointKasaneLength>n[   45]:
+<st>n[  1]:<r>n[  7]:<JointKasaneLength>n[   45]:
+<st>n[  1]:<r>n[  8]:<JointKasaneLength>n[   45]:
+<st>n[  1]:<r>n[  9]:<JointKasaneLength>n[   45]:
+<st>n[  1]:<r>n[ 10]:<JointKasaneLength>n[   45]:
+<st>n[  1]:<r>n[ 11]:<JointKasaneLength>n[   45]:
+<st>n[  2]:<r>n[  0]:<JointKasaneLength>n[   40]:
+<st>n[  2]:<r>n[  1]:<JointKasaneLength>n[   40]:
+<st>n[  2]:<r>n[  2]:<JointKasaneLength>n[   40]:
+<st>n[  2]:<r>n[  3]:<JointKasaneLength>n[   40]:
+<st>n[  2]:<r>n[  4]:<JointKasaneLength>n[   40]:
+<st>n[  2]:<r>n[  5]:<JointKasaneLength>n[   40]:
+<st>n[  2]:<r>n[  6]:<JointKasaneLength>n[   45]:
+<st>n[  2]:<r>n[  7]:<JointKasaneLength>n[   45]:
+<st>n[  2]:<r>n[  8]:<JointKasaneLength>n[   45]:
+<st>n[  2]:<r>n[  9]:<JointKasaneLength>n[   45]:
+<st>n[  2]:<r>n[ 10]:<JointKasaneLength>n[   45]:
+<st>n[  2]:<r>n[ 11]:<JointKasaneLength>n[   45]:
+<st>n[  3]:<r>n[  0]:<JointKasaneLength>n[   40]:
+<st>n[  3]:<r>n[  1]:<JointKasaneLength>n[   40]:
+<st>n[  3]:<r>n[  2]:<JointKasaneLength>n[   40]:
+<st>n[  3]:<r>n[  3]:<JointKasaneLength>n[   40]:
+<st>n[  3]:<r>n[  4]:<JointKasaneLength>n[   40]:
+<st>n[  3]:<r>n[  5]:<JointKasaneLength>n[   40]:
+<st>n[  3]:<r>n[  6]:<JointKasaneLength>n[   45]:
+<st>n[  3]:<r>n[  7]:<JointKasaneLength>n[   45]:
+<st>n[  3]:<r>n[  8]:<JointKasaneLength>n[   45]:
+<st>n[  3]:<r>n[  9]:<JointKasaneLength>n[   45]:
+<st>n[  3]:<r>n[ 10]:<JointKasaneLength>n[   45]:
+<st>n[  3]:<r>n[ 11]:<JointKasaneLength>n[   45]:
+------------------------------------------------------------------------------------------
+<JointAssetsuChidimi>f[2.000000]:<JointKikaiNobi>n[   10]:<JointYousetsuNobiNobi>n[    0]:
+------------------------------------------------------------------------------------------
+<count>n[  0]:<JointDistL>n[   20]:<JointDistLen>n[    0]:
+<count>n[  1]:<JointDistL>n[    0]:<JointDistLen>n[  500]:
+<count>n[  2]:<JointDistL>n[    0]:<JointDistLen>n[    0]:
+<count>n[  3]:<JointDistL>n[    0]:<JointDistLen>n[    0]:
+<count>n[  4]:<JointDistL>n[    0]:<JointDistLen>n[    0]:
+<LapJointDistType>n[    1]:
+<CouplerType>n[  1]:
+------------------------------------------------------------------------------------------
+<MarumeBaseLength>n[      3500]:<MarumeLowerLength>n[       250]:<MarumeUpperLength>n[       500]:<MarumeAncLength>n[       100]:<MarumeBaseTeityaku>n[    1]:
+------------------------------------------------------------------------------------------
+<DmFollowsDmFollow>n[  1]:
+------------------------------------------------------------------------------------------
+<HojokinTeityakuLength>n[    0]:<HojokinTeityakuD>n[    0]:<HojokinYotyouLength>n[    0]:<HojokinYotyouD>n[    0]:
+------------------------------------------------------------------------------------------
+

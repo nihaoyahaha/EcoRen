@@ -1,0 +1,2594 @@
+::PilBody format Version 1.00::
+<PilBodyMax>n[  216]:
++++<Number>n[    0]:<Flor>s[1SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445239894978991  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    1]:<Flor>s[1SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554964305462478  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    2]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445239996378230  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    3]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240350244677  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    4]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240121837668  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    5]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240407892401  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    6]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240536327214  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    7]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240447267964  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    8]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554972700998198  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[    9]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240686472639  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   10]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445240964097064  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   11]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445241046273640  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   12]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445241138451990  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   13]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445241222349394  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   14]:<Flor>s[1SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445241291710315  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   15]:<Flor>s[1SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    1]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445241351383957  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   16]:<Flor>s[1SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554965130020830  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   17]:<Flor>s[1SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445241511979073  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   18]:<Flor>s[2SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954207178268  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   19]:<Flor>s[2SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554967971783844  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   20]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954529063719  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   21]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954632496580  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   22]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954714481160  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   23]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954784942933  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   24]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954865518540  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   25]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954924135666  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   26]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441954985884851  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   27]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955045100405  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   28]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955184221727  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   29]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955287644351  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   30]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955373030575  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   31]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955432403455  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   32]:<Flor>s[2SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955518532119  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   33]:<Flor>s[2SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955592534681  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   34]:<Flor>s[2SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554965491352988  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   35]:<Flor>s[2SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132441955775641351  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   36]:<Flor>s[3SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258122729479  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   37]:<Flor>s[3SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968118755459  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   38]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258178658760  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   39]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258566099008  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   40]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258233646398  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   41]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258620779185  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   42]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258350506082  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   43]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258676394317  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   44]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258397219154  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   45]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258765758439  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   46]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445258909800883  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   47]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445259032141408  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   48]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445259084629027  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   49]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445259152277021  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   50]:<Flor>s[3SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445259251017709  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   51]:<Flor>s[3SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445259344922457  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   52]:<Flor>s[3SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554965685112514  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   53]:<Flor>s[3SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445259613349251  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   54]:<Flor>s[4SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445294852441494  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   55]:<Flor>s[4SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968247178591  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   56]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445294909465448  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   57]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295203961479  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   58]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445294971179829  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   59]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295245832242  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   60]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295030699226  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   61]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295289103349  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   62]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295061473586  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   63]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295369401676  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   64]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295460789172  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   65]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295508280648  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   66]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295587487779  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   67]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295658720728  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   68]:<Flor>s[4SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295702147991  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   69]:<Flor>s[4SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295733554517  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   70]:<Flor>s[4SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554965901073947  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   71]:<Flor>s[4SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15200]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445295914782486  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   72]:<Flor>s[5SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300550641149  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   73]:<Flor>s[5SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968380878832  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   74]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300583448787  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   75]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300762012037  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   76]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300620471915  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   77]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300826067769  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   78]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300654217000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   79]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300986833528  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   80]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300686399472  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   81]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445300907315432  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   82]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301085114417  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   83]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301325216714  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   84]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301137445925  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   85]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301566594376  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   86]:<Flor>s[5SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301159003226  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   87]:<Flor>s[5SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301589245401  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   88]:<Flor>s[5SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554966215197863  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   89]:<Flor>s[5SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132445301622052927  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   90]:<Flor>s[6SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591143450403  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   91]:<Flor>s[6SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968511873907  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   92]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591392230888  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   93]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591740011314  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   94]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591537210577  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   95]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591802202518  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   96]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591590954795  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   97]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591846416014  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   98]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591640011739  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[   99]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591880946833  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  100]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592222062519  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  101]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592392189318  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  102]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592352039734  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  103]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592416716176  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  104]:<Flor>s[6SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592462186202  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  105]:<Flor>s[6SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592515468430  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  106]:<Flor>s[6SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554966460550480  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  107]:<Flor>s[6SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592749850515  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  108]:<Flor>s[7SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442628641337881  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  109]:<Flor>s[7SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968643916200  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  110]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442628687427683  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  111]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591740011314  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  112]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626310151577  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  113]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591802202518  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  114]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626341552954  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  115]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591846416014  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  116]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626387482175  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  117]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591880946833  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  118]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626489036570  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  119]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592392189318  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  120]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626531376000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  121]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592416716176  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  122]:<Flor>s[7SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626556839233  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  123]:<Flor>s[7SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442631962159965  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  124]:<Flor>s[7SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554967387110380  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  125]:<Flor>s[7SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442632830610018  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  126]:<Flor>s[8SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442636370559754  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  127]:<Flor>s[8SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968784294716  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  128]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442636443518815  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  129]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442636653715187  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  130]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626310151577  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  131]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591802202518  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  132]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626341552954  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  133]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591846416014  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  134]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626387482175  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  135]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591880946833  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  136]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626489036570  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  137]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592392189318  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  138]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626531376000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  139]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592416716176  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  140]:<Flor>s[8SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626556839233  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  141]:<Flor>s[8SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442631962159965  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  142]:<Flor>s[8SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2200]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554967642076457  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  143]:<Flor>s[8SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15150]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442636825605536  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  144]:<Flor>s[9SL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442642694268846  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  145]:<Flor>s[9SL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554968990297670  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  146]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442642794420806  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  147]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442643318962872  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  148]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626310151577  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  149]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591802202518  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  150]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626341552954  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  151]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591846416014  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  152]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626387482175  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  153]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442591880946833  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  154]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626489036570  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  155]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592392189318  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  156]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626531376000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  157]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442592416716176  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  158]:<Flor>s[9SL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626556839233  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  159]:<Flor>s[9SL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442631962159965  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  160]:<Flor>s[9SL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554969088858746  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  161]:<Flor>s[9SL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442643219583074  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  162]:<Flor>s[10SL      ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648047120050  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  163]:<Flor>s[10SL      ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554969330053564  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  164]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648132275169  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  165]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648383483704  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  166]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648162892669  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  167]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648404884649  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  168]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648212258652  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  169]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648424572728  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  170]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648245225270  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  171]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648444880357  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  172]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648278655271  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  173]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648463939102  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  174]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442626531376000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  175]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648482372403  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  176]:<Flor>s[10SL      ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648308025252  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  177]:<Flor>s[10SL      ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648505804066  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  178]:<Flor>s[10SL      ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554969390895788  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  179]:<Flor>s[10SL      ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442648527520168  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  180]:<Flor>s[11SL      ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442650838209808  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  181]:<Flor>s[11SL      ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554969577257040  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  182]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442650922571608  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  183]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651383787537  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  184]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442650956784717  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  185]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651363318479  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  186]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442650993655282  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  187]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651350975741  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  188]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651015843973  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  189]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651333479000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  190]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651036315700  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  191]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651318011816  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  192]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651056471633  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  193]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651304421300  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  194]:<Flor>s[11SL      ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651067718976  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  195]:<Flor>s[11SL      ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651278175953  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  196]:<Flor>s[11SL      ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554969609444353  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  197]:<Flor>s[11SL      ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651256616959  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  198]:<Flor>s[RSL       ]:<ListName>s[C21       ]:<Num>n[    1]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      2910]:<x2>n[      3960]:<y1>n[      2100]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442655745267540  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  199]:<Flor>s[RSL       ]:<ListName>s[C24       ]:<Num>n[    2]:<Yori>n[    7]:
+---<Div>n[    0]:
+<AxisName>s[X1        ]:<DivideType>n[    2]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    1]:<Divide>n[       550]:
+<x1>n[      2910]:<x2>n[      3925]:<y1>n[     14000]:<y2>n[     14900]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554969874851043  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  200]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[    3]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442655807291361  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  201]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[    4]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X2        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[      8725]:<x2>n[      9875]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651383787537  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  202]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[    5]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442655845254351  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  203]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[    6]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X3        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     14825]:<x2>n[     15975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651363318479  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  204]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[    7]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442650993655282  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  205]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[    8]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X4        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     20825]:<x2>n[     21975]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651350975741  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  206]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[    9]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651015843973  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  207]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[   10]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X5        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     26925]:<x2>n[     28075]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651333479000  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  208]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[   11]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651036315700  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  209]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[   12]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X6        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     32975]:<x2>n[     34125]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651318011816  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  210]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[   13]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651056471633  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  211]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[   14]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X7        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     39025]:<x2>n[     40175]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651304421300  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  212]:<Flor>s[RSL       ]:<ListName>s[C22       ]:<Num>n[   15]:<Yori>n[    8]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651067718976  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  213]:<Flor>s[RSL       ]:<ListName>s[C25       ]:<Num>n[   16]:<Yori>n[    2]:
+---<Div>n[    0]:
+<AxisName>s[X8        ]:<DivideType>n[    2]:<Divide>n[       575]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     45075]:<x2>n[     46225]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651278175953  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  214]:<Flor>s[RSL       ]:<ListName>s[C23       ]:<Num>n[   17]:<Yori>n[    9]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y1        ]:<DivideType>n[    1]:<Divide>n[        50]:
+<x1>n[     50890]:<x2>n[     51940]:<y1>n[      2300]:<y2>n[      3050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132554970088391951  ]:
+<ConstructionSection>n[  0]:
++++<Number>n[  215]:<Flor>s[RSL       ]:<ListName>s[C26       ]:<Num>n[   18]:<Yori>n[    3]:
+---<Div>n[    0]:
+<AxisName>s[X9        ]:<DivideType>n[    1]:<Divide>n[        90]:
+---<Div>n[    1]:
+<AxisName>s[Y2        ]:<DivideType>n[    2]:<Divide>n[        50]:
+<x1>n[     50840]:<x2>n[     51940]:<y1>n[     14300]:<y2>n[     15050]:
+<OffsetX>n[         0]:<OffsetY>n[         0]:
+<RoofStop>n[    0]:
+<StandAloneBaseEnable>n[    0]:<StandAloneBaseNige>n[    0]:<StandAloneBaseLevel>n[    0]:<StandAloneBase_bFoundationPro>n[    0]:<StandAloneBase_FoundationProID>n[    0]:
+<RotateAngle>f[            0.000000]:
+<LastEditTime>s[132442651256616959  ]:
+<ConstructionSection>n[  0]:

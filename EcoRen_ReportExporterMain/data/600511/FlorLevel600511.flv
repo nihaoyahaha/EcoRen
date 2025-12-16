@@ -1,0 +1,14 @@
+:: FlorLevel format Version 1.01 ::
+<FlorLevelMax>n[   12]:
++++<Num>n[  0]:<Name>s[1SL       ]:<Level>n[         0]:<Fc>n[        36]:
++++<Num>n[  1]:<Name>s[2SL       ]:<Level>n[      2860]:<Fc>n[        36]:
++++<Num>n[  2]:<Name>s[3SL       ]:<Level>n[      5720]:<Fc>n[        36]:
++++<Num>n[  3]:<Name>s[4SL       ]:<Level>n[      8580]:<Fc>n[        36]:
++++<Num>n[  4]:<Name>s[5SL       ]:<Level>n[     11440]:<Fc>n[        32]:
++++<Num>n[  5]:<Name>s[6SL       ]:<Level>n[     14300]:<Fc>n[        32]:
++++<Num>n[  6]:<Name>s[7SL       ]:<Level>n[     17160]:<Fc>n[        32]:
++++<Num>n[  7]:<Name>s[8SL       ]:<Level>n[     20020]:<Fc>n[        32]:
++++<Num>n[  8]:<Name>s[9SL       ]:<Level>n[     22880]:<Fc>n[        30]:
++++<Num>n[  9]:<Name>s[10SL      ]:<Level>n[     25740]:<Fc>n[        30]:
++++<Num>n[ 10]:<Name>s[11SL      ]:<Level>n[     28600]:<Fc>n[        30]:
++++<Num>n[ 11]:<Name>s[RSL       ]:<Level>n[     31460]:<Fc>n[        30]:
